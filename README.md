@@ -1,2 +1,2 @@
 # sunxiaochuan
-禁止抛尸
+that's a music app
